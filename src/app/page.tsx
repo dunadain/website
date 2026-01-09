@@ -9,7 +9,10 @@ export default function Home() {
     <div className="min-h-screen bg-black text-white font-sans">
       {/* Navigation */}
       <nav className="flex items-center justify-between px-8 py-6 max-w-7xl mx-auto">
-        <div className="text-2xl font-bold tracking-tighter">酒剑 游戏</div>
+        <div className="text-2xl font-bold tracking-tighter">
+          <div>酒剑 游戏</div>
+          <div className="text-sm font-normal text-zinc-400">9sword games</div>
+        </div>
         <div className="hidden md:flex gap-8 text-sm font-medium text-zinc-400">
           <a href="#" className="hover:text-white transition-colors">游戏</a>
           <a href="#" className="hover:text-white transition-colors">工作室</a>
